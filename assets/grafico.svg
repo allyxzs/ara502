@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Margens e estoque da demo do ARA 502">
+<rect width="820" height="460" fill="#f7efe0"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#4a2c14">ARA 502 — Varejo &amp; Lojas</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#8a6a4a">Margem por produto (sobre o preço) · cor = situação do estoque · dados fictícios da demo</text>
+<text x="40" y="118" font-family="Georgia,serif" font-size="15" fill="#4a2c14">Camiseta básica</text>
+<rect x="230" y="104" width="340" height="16" rx="4" fill="#eadfc8"/>
+<rect x="230" y="104" width="181" height="16" rx="4" fill="#2e6b46"/>
+<text x="582" y="118" font-family="Georgia,serif" font-size="13" fill="#2e6b46">53,3% · estoque 42/10 · ok</text>
+<text x="40" y="156" font-family="Georgia,serif" font-size="15" fill="#4a2c14">Tênis runner</text>
+<rect x="230" y="142" width="340" height="16" rx="4" fill="#eadfc8"/>
+<rect x="230" y="142" width="136" height="16" rx="4" fill="#c26d1b"/>
+<text x="582" y="156" font-family="Georgia,serif" font-size="13" fill="#c26d1b">40,0% · estoque 6/8 · repor</text>
+<text x="40" y="194" font-family="Georgia,serif" font-size="15" fill="#4a2c14">Mochila urbana</text>
+<rect x="230" y="180" width="340" height="16" rx="4" fill="#eadfc8"/>
+<rect x="230" y="180" width="170" height="16" rx="4" fill="#b03a2e"/>
+<text x="582" y="194" font-family="Georgia,serif" font-size="13" fill="#b03a2e">50,0% · estoque 0/5 · esgotado</text>
+<text x="40" y="232" font-family="Georgia,serif" font-size="15" fill="#4a2c14">Boné</text>
+<rect x="230" y="218" width="340" height="16" rx="4" fill="#eadfc8"/>
+<rect x="230" y="218" width="217" height="16" rx="4" fill="#2e6b46"/>
+<text x="582" y="232" font-family="Georgia,serif" font-size="13" fill="#2e6b46">63,9% · estoque 25/10 · ok</text>
+<text x="40" y="270" font-family="Georgia,serif" font-size="15" fill="#4a2c14">Meia (par)</text>
+<rect x="230" y="256" width="340" height="16" rx="4" fill="#eadfc8"/>
+<rect x="230" y="256" width="220" height="16" rx="4" fill="#c26d1b"/>
+<text x="582" y="270" font-family="Georgia,serif" font-size="13" fill="#c26d1b">64,8% · estoque 8/12 · repor</text>
+<text x="40" y="306" font-family="Georgia,serif" font-size="16" fill="#4a2c14">Dia 2026-12-15: 6 vendas · faturamento R$ 679,00 · ticket médio R$ 113,17 · 3 alertas de estoque</text>
+<text x="40" y="440" font-family="Georgia,serif" font-size="12" fill="#a08a68">Não emite nota fiscal. Gráfico gerado pelo próprio ARA 502 (comando grafico).</text>
+</svg>
